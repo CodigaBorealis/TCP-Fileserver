@@ -27,5 +27,7 @@ Requirements:
 - CMake
 
 ```bash
-cmake -S . -B build
-cmake --build build
+git clone git@github.com:CodigaBorealis/TCP-Fileserver.git
+cd TCP-FileServer
+mkdir build
+cmake -B build
